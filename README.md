@@ -4,6 +4,16 @@
 
 # AI Berkshire - AI 时代的价值投资研究框架
 
+<!-- BUFFETT-MEMORIAL:START 展示期：2026-12-02 至 2026-12-08；12 月 9 日删除本段 -->
+> **悼念沃伦·巴菲特**
+>
+> 感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。
+>
+> AI Berkshire 因你的理念而受益，谨致哀思与谢意。
+>
+> <sub>悼念周：2026年12月2日至12月8日</sub>
+<!-- BUFFETT-MEMORIAL:END -->
+
 > "Price is what you pay, value is what you get." — Warren Buffett
 >
 > 用 AI 重新定义投资研究的深度与效率。
@@ -14,7 +24,17 @@
 
 > 📮 **仓库是全量框架，公众号是精选。** 真正值得深研的公司，加上报告之外我自己的判断与取舍，都在微信公众号「**复利炼丹炉**」——[扫码关注 ↓](#精选研究首发于公众号)
 
-[实盘业绩](#real-track-record) · [为什么不能直接问AI](#为什么不能直接问-ai) · [Skills 一览](#skills-一览19个) · [快速开始](#快速开始) · [实战报告](#实战研究报告) · [设计理念](#设计理念) · [公众号](#精选研究首发于公众号)
+> 🎓 **互动财报课程：[复利学堂 · 看懂一家公司](apps/financial-academy/)**。12 章、72 个知识点、48 道章节题与 24 道结业题，含互动实验、错题复习及出师门槛；源码、题库和本地运行说明均已入库。
+
+<!-- REPORTS-BANNER:START 由 tools/reports_index.py 自动更新，勿手改 -->
+
+> 📖 **想读报告，用 [阅读站](https://xbtlin.github.io/ai-berkshire/)**：成品报告按公司、专题、时间整理，电脑和手机都好读，可搜索、记住阅读进度。
+>
+> 📊 全部 2315 份报告（含底稿）· 114 家公司 · 29 个专题，GitHub 上的完整目录见 [研究报告索引](reports/README.md)，更新至 2026-12-04。
+
+<!-- REPORTS-BANNER:END -->
+
+[📖 阅读站](https://xbtlin.github.io/ai-berkshire/) · [实盘业绩](#real-track-record) · [为什么不能直接问AI](#为什么不能直接问-ai) · [Skills 一览](#skills-一览22个) · [快速开始](#快速开始) · [实战报告](#实战研究报告) · [研究索引](reports/README.md) · [设计理念](#设计理念) · [公众号](#精选研究首发于公众号)
 
 ---
 
@@ -55,6 +75,10 @@
 <img src="assets/wechat-qr.png" width="160" alt="微信公众号：复利炼丹炉" />
 
 **复利炼丹炉** —— 用 AI 炼投研这颗丹。
+
+> ⚠️ **官方渠道只有三个**：本仓库、[阅读站](https://xbtlin.github.io/ai-berkshire/)、公众号「复利炼丹炉」。**不收费、不荐股、不带单、不建投资群，也不以任何形式收款**。ai-berkshire.com、aiberkshire.com 等域名由他人注册，与本项目无关；凡以 AI Berkshire 名义拉群、收费、推荐个股的都不是本人。
+
+已发表文章按公司归档在 [投资炼丹/](投资炼丹/README.md)，每篇附对应的研究原稿。
 
 ---
 
@@ -166,19 +190,21 @@ AI Berkshire 确保：**同样的输入 → 结构一致、深度一致的输出
 
 
 **三层设计哲学**：
-- **Skill 层**：把"你要做什么"抽象成 19 个明确入口——深度研究、财报分析、行业筛选、持仓管理、思维工具，按场景选用
+- **Skill 层**：把"你要做什么"抽象成 22 个明确入口——深度研究、财报分析、行业筛选、持仓管理、思维工具，按场景选用
 - **Agent 层**：团队型 skill（如 `/investment-team`、`/earnings-team`）由 Team Lead 并行调度 4 个大师视角 Agent——各自独立搜索、独立判断、互相挑战，最后综合研判；轻量 skill 不经过这一层，直连工具快进快出
 - **工具层**：精确计算、实时检索、报告抽检——保证每份报告的数据严谨性可验证
 
 ---
 
-## Skills 一览（19个）
+## Skills 一览（22个）
 
 ### 🔬 深度研究类
 
 | Skill | 用途 | 适合场景 |
 |-------|------|---------|
 | [`/investment-research`](skills/investment-research.md) | 四大师综合深度分析 | 对一家上市公司进行全方位投资研究 |
+| [`/investment-research-lite`](skills/investment-research-lite.md) | 四大师综合深度分析（精简版） | 流程同上、规则合并，token 约为原版一半 |
+| [`/company-valuation`](skills/company-valuation.md) | 公司内在价值与估值复核 | 腾讯等重点公司及美股七姐妹：现金流、SOTP、反向估值与可复算验证 |
 | [`/investment-team`](skills/investment-team.md) | 多Agent并行投研团队 | 4个Agent并行研究，最快速、最全面 |
 | [`/management-deep-dive`](skills/management-deep-dive.md) | 管理层纵深研究 | "买股票就是买人"——当管理层是核心变量时深挖 |
 | [`/private-company-research`](skills/private-company-research.md) | 未上市公司深度研究 | 研究蚂蚁、SpaceX等信息稀缺的未上市公司 |
@@ -199,12 +225,14 @@ AI Berkshire 确保：**同样的输入 → 结构一致、深度一致的输出
 | [`/industry-funnel`](skills/industry-funnel.md) | 行业漏斗筛选 | 全市场 → 粗筛 ≤10 家 → 终选 3 家深度分析 |
 | [`/quality-screen`](skills/quality-screen.md) | 去劣筛选（7条硬指标） | 快速排除非一流公司，支持个股/行业/指数/主题批量筛 |
 | [`/bottleneck-hunter`](skills/bottleneck-hunter.md) | 供应链瓶颈猎手 | 从超级趋势出发，寻找产业链物理瓶颈和套利机会 |
+| [`/era-alpha`](skills/era-alpha.md) | 时代α捕手 | 识别时代级高增长主线中的核心α，验证增长可持续性，给出介入与退出纪律 |
 | [`/investment-checklist`](skills/investment-checklist.md) | 巴菲特买入前 Checklist | 六关快速筛选，10分钟决定是否值得深入 |
 
 ### 📈 持仓管理类
 
 | Skill | 用途 | 适合场景 |
 |-------|------|---------|
+| [`/income-investment`](skills/income-investment.md) | 收益型股票分析 | 区分可持续收益、机会型高息与收益率陷阱 |
 | [`/portfolio-review`](skills/portfolio-review.md) | 组合管理与优化 | 从"研究公司"升级到"管理组合"——仓位、集中度、再平衡 |
 | [`/thesis-tracker`](skills/thesis-tracker.md) | 投资论文追踪 | 买入后的纪律系统：持续跟踪论文是否被证伪 |
 | [`/thesis-drift`](skills/thesis-drift.md) | 投资论文漂移检测 | 对比两份论文/报告，区分事实变化、估值变化与措辞变化 |
@@ -217,6 +245,13 @@ AI Berkshire 确保：**同样的输入 → 结构一致、深度一致的输出
 | [`/dyp-ask`](skills/dyp-ask.md) | 段永平问答 | 以段永平的方式思考任何问题——商业、投资、人生 |
 | [`/financial-data`](skills/financial-data.md) | 财务数据获取与交叉验证规范 | 确保关键数据来自2个独立来源，误差>1%告警 |
 | [`/wechat-article`](skills/wechat-article.md) | 微信公众号文章 | 作者、编辑、读者三Agent协作，产出可发布文章 |
+| [`/eval-bench`](skills/eval-bench.md) | 自动化评测与模型打分 | 26 条 Rubric 去劣质检、双轨 Benchmark 跑分与双盲对比（详见 [evals/README.md](evals/README.md)） |
+
+### 🔗 搭配 Claude Code 内置的 /deep-research
+
+除以上 22 个 skill 外，Claude Code 自带一个 `/deep-research` 深度研究编排器（内置于客户端，不由本仓库分发，安装 Claude Code 即可使用）。它的流程是：把问题拆成 5 个检索角度并行搜索 → 抓取来源、提取可证伪论断 → 每条论断由 3 个独立 Agent 对抗验证（3 票中 2 票证伪才剔除）→ 按置信度合成带引用来源的报告。核心价值是每条结论都被人试图推翻过，而不是搜到什么写什么。
+
+适合在运行本仓库的个股/行业 skill 之前，先对一个关键事实判断做独立核查。实战示例：[存储涨价周期研究](reports/存储行业/存储涨价周期研究-还能维持几年高价-20260727.md)（106 个检索/验证 Agent，23 条论断三票制交叉验证）、[diffusion LLM 技术路线综述](reports/大模型技术/diffusion-LLM技术路线综述-与AR对比-20260706.md)（25 条论断验证，22 条确认、3 条被证伪）。
 
 ---
 
@@ -345,6 +380,7 @@ REM 可选：安装 Codex slash prompts
 /investment-checklist 茅台, 英伟达, 苹果
 
 # 持仓管理
+/income-investment Verizon mode=existing role=core-income quantity=100 cost_basis=39.50 tax_residence=France horizon=5y
 /portfolio-review 腾讯30%, 美团20%, 茅台20%, 现金30%
 /thesis-tracker 拼多多
 /thesis-drift 拼多多 reports/拼多多-thesis-2025Q4.md reports/拼多多-thesis-2026Q1.md
@@ -640,12 +676,30 @@ REM 可选：安装 Codex slash prompts
 
 > 以下是使用本框架生成的真实投资研究报告，展示 AI 投研的实际输出效果。
 
+<!-- REPORTS-INDEX:START 由 tools/reports_index.py 自动更新，勿手改 -->
+
+**📊 [全部研究索引 →](reports/README.md)** ｜ 2315 份报告 · 114 家公司 · 29 个专题 · 更新至 2026-12-04
+
+最近更新：
+
+| 日期 | 报告 | 归属 |
+|------|------|------|
+| 2026-12-04 | [腾讯十年后：注意力只多两成，算力开支决定自由现金流](reports/腾讯/腾讯十年后-注意力算力与入口-20261204.md) | 腾讯 |
+| 2026-12-04 | [MiniMax M4 之后：投资论文更新与内在价值重估](reports/MINIMAX/MiniMax-M4投资论文更新与内在价值重估-20261204.md) | MiniMax |
+| 2026-12-04 | [M4 的 27 个开源第一，和它不是第一的六个基准](reports/AI产业研究/公众号-MiniMax-M4技术报告解读-20261204.md) | AI产业研究 |
+| 2026-12-04 | [看懂 MiniMax M4：2.74 万亿参数、跑在国产芯片上的开源旗舰](reports/大模型技术/MiniMax-M4技术报告深度解读-20261204.md) | 大模型技术 |
+| 2026-12-03 | [智谱（Z.AI，02513.HK）投资研究报告](reports/智谱/智谱-research-20261203.md) | 智谱 |
+| 2026-12-03 | [MiniMax（稀宇科技，00100.HK）费雪寻找普通股15条原则深度分析](reports/MINIMAX/MiniMax-费雪15条原则深度分析-20261203.md) | MiniMax |
+
+<!-- REPORTS-INDEX:END -->
+
 | 公司 | 使用 Skill | 核心结论 | 报告链接 |
 |------|-----------|---------|---------|
 | 拼多多 (PDD) | `/investment-team` | 综合3.4/5，极度便宜但10年确定性不足，适合中等仓位 | [查看报告](reports/拼多多/) |
 | 腾讯控股 (0700.HK) | `/investment-research` | 社交垄断+资本配置卓越，14x前瞻PE合理偏低 | [查看报告](reports/腾讯/) |
 | 7家公司对比 | `/investment-checklist` | 茅台、腾讯通过；英伟达、美团、快手有条件通过；拼多多、泡泡玛特灰色 | [查看报告](reports/多公司对比-checklist-20260408.md) |
 | 大师持仓追踪 | 自定义研究 | 巴菲特/李录/段永平最新13F持仓+PDD成本分析 | [查看报告](reports/大师持仓追踪-research-20260408.md) |
+| 折扣零售产业链 | `/industry-research` | 逻辑链6环中2环已证伪（尾货供给枯竭、线上量价齐升）；最佳环节是奥莱物业与消费REITs而非线上特卖平台 | [查看报告](reports/折扣零售产业链/) |
 
 > *更多报告将持续添加。欢迎 PR 提交你用本框架生成的研究报告。*
 
@@ -668,6 +722,8 @@ REM 可选：安装 Codex slash prompts
 
 ### 金融严谨性工具 (`tools/financial_rigor.py`)
 
+专门估值可调用 `/company-valuation 腾讯`（Codex 使用 `$company-valuation 腾讯`）。[公司方法指南](tools/valuation/company-playbooks.md) 覆盖 14 家公司；[估值引擎](tools/valuation/model-schema.md) 使用 Decimal 计算 DCF、股权桥、敏感性与反向估值。[验证记录](tools/valuation/validation.md) 区分算术测试、行为复核和仍需当期验证的经济假设。
+
 | 功能 | 命令 | 解决的问题 |
 |------|------|-----------|
 | **市值验算** | `verify-market-cap` | 股价×总股本 精确计算，检测单位错误 |
@@ -678,6 +734,13 @@ REM 可选：安装 Codex slash prompts
 | **精确计算器** | `calc` | 任意财务表达式精确计算，替代LLM心算 |
 
 **设计原则**：所有计算使用 Python `decimal.Decimal`（精确十进制），非 `float`（浮点近似）。`0.1 + 0.2 = 0.3` 在金融场景中不允许失败。
+
+### 自动化评测体系（`evals/`）
+
+用 [`/eval-bench`](skills/eval-bench.md) 或 `python3 evals/run_eval.py` 对任意研报与任意「模型 + Harness」组合打分：
+
+- **去劣优先 + 深度拉分**：L1 确定性红线 + L2 3 组并行大模型裁判（带原文引用核验防幻觉与跨家族多裁判面板），10 条 P0 红线一票封顶、10 条 P1 基础分（45 分）+ 6 条 S 级 0–5 锚定深度分（55 分），详情见 [评测体系说明](evals/README.md) 与 [评测体系深度报告](evals/EVAL_REPORT-20261206.md)
+- **双轨基准与榜单**：6 道去剧透防记忆污染闭卷陷阱题 + 4 道真实联网端到端实战题，超时与研报硬伤严格分列，支持位置互换双盲对比，实测记录见 [评测榜单](evals/LEADERBOARD.md)
 
 ---
 
@@ -709,4 +772,10 @@ MIT License
 
 如果这个项目对你有帮助，请给一个 Star 支持！精选公司研究与个人判断首发于微信公众号「**复利炼丹炉**」（二维码见[文首](#精选研究首发于公众号)）。
 
-[![Star History Chart](https://api.star-history.com/svg?repos=xbtlin/ai-berkshire&type=Date)](https://star-history.com/#xbtlin/ai-berkshire&Date)
+<a href="https://github.com/xbtlin/ai-berkshire/stargazers">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/star-history-dark.svg">
+    <img alt="Star History Chart" src="assets/star-history.svg">
+  </picture>
+</a>
+
